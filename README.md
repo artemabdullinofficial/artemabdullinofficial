@@ -21,7 +21,7 @@
 ## Reading Now (1):
 - *Grokking Machine Learning, Second Edition* by Luis Serrano https://www.amazon.com/Grokking-Machine-Learning-Second-Serrano/dp/1633434540
 
-## Have Read (5):
+## Have Read (6):
 - *Soft Skills: The software developer's life manual* by John Sonmez https://www.amazon.com/Soft-Skills-software-developers-manual/dp/1617292397
 - *Amazon Web Services in Action, Third Edition: An in-depth guide to AWS* by Andreas Wittig, Michael Wittig https://www.amazon.com/Amazon-Services-Action-Third-depth/dp/163343916X
 - *PostgreSQL Mistakes and How to Avoid Them* by Jimmy Angelakos https://www.amazon.com/PostgreSQL-Mistakes-How-Avoid-Them/dp/163343687X
