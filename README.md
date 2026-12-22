@@ -1,22 +1,10 @@
 # Biography
 
 ## Hard Skills:
-- TypeScript
-- Node.js, NestJS
-- PostgreSQL, MySQL, MariaDB, MongoDB, Redis, ClickHouse
-- Apache Kafka, RabbitMQ, BullMQ, NATS
-- AWS / AWS IAM / AWS EC2 / AWS RDS / AWS S3 / AWS SQS / AWS CloudWatch / AWS Secrets Manager / AWS CloudFront / AWS ECS / AWS Fargate
-- Terraform, Argo CD, Kubernetes
-- Microservices, GRPC, GraphQL, Socket.io, Sentry, Datadog, Grafana, Prometheus, OpenSearch
-- Jira
 
-## Work Experience:
-- Boosta - Senior Backend Engineer
-- NDA - Middle Backend Engineer
-- NDA - Middle Backend Engineer
-- Corpsoft - Middle Backend Engineer / Team Lead
-- Dzencode - Middle Backend Engineer / Team Lead
-- Anoda - Junior Backend Engineer
+- Tech: Node.js, TypeScript, Python, PostgreSQL, Kafka, AWS, Kubernetes
+- Engineering: System Design, Distributed Systems, Performance Optimization, Cloud Infrastructure
+- AI & ML: Machine Learning, Mathematics, AI-assisted Development
 
 ## Reading Now (1):
 - *Grokking Machine Learning, Second Edition* by Luis Serrano https://www.amazon.com/Grokking-Machine-Learning-Second-Serrano/dp/1633434540
